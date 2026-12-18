@@ -2,6 +2,11 @@
 
 All notable changes to `@stackline/client-errors` are documented here.
 
+## [1.0.5] - 2026-12-18
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
+
 ## [1.0.2] - 2026-09-28
 
 - Organize the README with package links and the Stackline Reddit community.
